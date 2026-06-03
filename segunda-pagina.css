@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', 'Segoe UI', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: #050a14;
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 30px;
+    overflow-x: hidden;
+}
+
+.metal-sonic-theme {
+    background-image: 
+        radial-gradient(circle at center, rgba(230, 0, 0, 0.15) 0%, transparent 70%),
+        linear-gradient(rgba(5, 10, 20, 0.85), rgba(10, 25, 50, 0.9)), 
+        url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #0066ff;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 
+        0 0 10px rgba(0, 102, 255, 0.6),
+        0 0 20px rgba(230, 0, 0, 0.8);
+}
+
+p {
+    font-size: 1.15rem;
+    color: #94a3b8;
+    max-width: 550px;
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+    border-left: 3px solid #e60000;
+    border-right: 3px solid #e60000;
+    padding: 0 20px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: transparent;
+    border: 2px solid #e60000;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(230, 0, 0, 0.2);
+}
+
+.btn-voltar:hover {
+    background-color: #e60000;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(230, 0, 0, 0.6);
+    transform: translateY(-2px);
+}
